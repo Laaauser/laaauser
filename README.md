@@ -58,25 +58,6 @@
 
 </p>
 
-
-
-<br/>
-<br/>
-
-
-## 🌟 Meus Projetos 🌟
-
-<a href="https://github.com/Laaauser/Analise-de-Compras">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=Analise-de-Compras" />
-</a>
-<a href="https://github.com/Laaauser/FARMACIA">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=FARMACIA" />
-</a>
-
-<p align="left">
-  <a href="https://github.com/laaauser?tab=repositories" target="_blank"><img alt="All Repositories" title="All Repositories" src="https://img.shields.io/badge/-Ver%20Todos-2962FF?style=for-the-badge&logo=koding&logoColor=white"/></a>
-</p>
-
 <br/>
 <hr/>
 <br/>
