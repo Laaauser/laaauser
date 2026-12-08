@@ -2,6 +2,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=800&color=2E9EF7&center=true&vCenter=true&width=620&lines=Ol%C3%A1!+Seja+bem-vindo+ao+meu+mundinho.;Sempre+curioso%2C+sempre+aprendendo.;Explorando+tecnologia%2C+ci%C3%AAncia+e+arte." alt="Olá, seja bem-vindo" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+  <img src="./assets/banner-dark.png" alt="Banner" width="100%" />
+</picture>
+
 <sub><i>Curiosidade virando código, código virando solução.</i></sub>
 
 <br/><br/>
@@ -65,44 +71,13 @@ Para ativar os badges abaixo, descomente e preencha os links.
 
 <hr/>
 
-## Projetos em destaque
+## Projetos
 
-<div align="center">
-
-<a href="https://github.com/Laaauser/ConectaPrint">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=ConectaPrint&theme=tokyonight&hide_border=true&locale=pt-br" alt="ConectaPrint" />
-</a>
-<a href="https://github.com/Laaauser/SendTools">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=SendTools&theme=tokyonight&hide_border=true&locale=pt-br" alt="SendTools" />
-</a>
-<a href="https://github.com/Laaauser/FARMACIA">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=FARMACIA&theme=tokyonight&hide_border=true&locale=pt-br" alt="FARMACIA" />
-</a>
-<a href="https://github.com/Laaauser/Analise-de-Compras">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Laaauser&repo=Analise-de-Compras&theme=tokyonight&hide_border=true&locale=pt-br" alt="Analise-de-Compras" />
-</a>
-
-</div>
-
-### O que tem em cada um
-
-- **[ConectaPrint](https://github.com/Laaauser/ConectaPrint)** — aplicativo desktop em Python e CustomTkinter que descobre e reconfigura o IP de impressoras térmicas na rede. Suporta sete famílias de protocolo (XP0001, Elgin, Bematech, WIZnet, Gprinter, Epson e Goldensky), tem emulador de bancada e build em executável único.
-- **[SendTools](https://github.com/Laaauser/SendTools)** — extensão Chrome (Manifest V3) com painel flutuante em Shadow DOM que injeta mensagens salvas no campo em foco, preservando o cursor, funcionando em campos controlados por React/Vue e com desfazer por mensagem.
-- **[FARMACIA](https://github.com/Laaauser/FARMACIA)** — sistema de controle farmacêutico em Java: cadastro de produtos, controle de estoque e histórico de vendas, aplicando os pilares de orientação a objetos.
-- **[Analise-de-Compras](https://github.com/Laaauser/Analise-de-Compras)** — consultas SQL para relatórios de produtos, estoque, giro e margem, com ticket médio e comparativo de vendas em 30/60 dias e ano anterior.
-- **[Margem-Item](https://github.com/Laaauser/Margem-Item)** — consulta PostgreSQL que audita a precificação item a item: cruza o custo da última compra com a margem cadastrada e classifica o resultado como OK ou fora da faixa de tolerância.
-- **[GerenciadorDeTarefas](https://github.com/Laaauser/GerenciadorDeTarefas)** — aplicativo de linha de comando em Java para adicionar, listar, concluir e remover tarefas, com foco em CRUD e persistência simples.
-
-<hr/>
-
-## Estatísticas
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Laaauser&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&locale=pt-br" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laaauser&layout=compact&hide_border=true&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" />
-
-</div>
+| | |
+|:--|:--|
+| **[ConectaPrint](https://github.com/Laaauser/ConectaPrint)**<br/><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows" /> <img src="https://img.shields.io/badge/GUI-CustomTkinter-1f6feb?style=flat-square" alt="CustomTkinter" /><br/><sub>Aplicativo de campo que descobre e reconfigura o IP de impressoras térmicas na rede. Sete famílias de protocolo, emulador de bancada e build em executável único.</sub> | **[SendTools](https://github.com/Laaauser/SendTools)**<br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Chrome-MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome MV3" /><br/><sub>Extensão com painel flutuante em Shadow DOM que injeta mensagens salvas no campo em foco, preservando o cursor e funcionando em campos controlados por frameworks.</sub> |
+| **[FARMACIA](https://github.com/Laaauser/FARMACIA)**<br/><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/POO-8E44AD?style=flat-square" alt="POO" /><br/><sub>Sistema de controle farmacêutico: cadastro de produtos, controle de estoque e histórico de vendas, aplicando os pilares de orientação a objetos.</sub> | **[Analise-de-Compras](https://github.com/Laaauser/Analise-de-Compras)**<br/><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/Relat%C3%B3rios-2E9EF7?style=flat-square" alt="Relatórios" /><br/><sub>Consultas para relatórios de produtos, estoque, giro e margem, com ticket médio e comparativo de vendas em 30/60 dias e ano anterior.</sub> |
+| **[Margem-Item](https://github.com/Laaauser/Margem-Item)**<br/><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Precifica%C3%A7%C3%A3o-2E9EF7?style=flat-square" alt="Precificação" /><br/><sub>Auditoria de precificação item a item: cruza o custo da última compra com a margem cadastrada e sinaliza o que está fora da faixa tolerada.</sub> | **[GerenciadorDeTarefas](https://github.com/Laaauser/GerenciadorDeTarefas)**<br/><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/CLI-4D4D4D?style=flat-square&logo=gnubash&logoColor=white" alt="CLI" /><br/><sub>Aplicativo de linha de comando para adicionar, listar, concluir e remover tarefas, com foco em CRUD e organização de estado.</sub> |
 
 <hr/>
 
